@@ -1,0 +1,4 @@
+Coloque aqui as 7 imagens reais do carrossel (1.jpg até 7.jpg),
+na mesma ordem listada no manifest.json.
+
+Depois de colocar as imagens de verdade, apague este arquivo.
